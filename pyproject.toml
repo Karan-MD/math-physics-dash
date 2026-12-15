@@ -1,0 +1,8 @@
+[project]
+name = "math-physics-dash"
+version = "0.1.0"
+description = "A reference-inspired math and physics platform game"
+requires-python = ">=3.12"
+dependencies = [
+    "pygame-ce>=2.5.8",
+]
